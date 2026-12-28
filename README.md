@@ -59,6 +59,8 @@ Run from the repository root.
 
 ## Camera-ready: paper element to script and data
 
+The camera-ready cites commit `9760b04f57ac8aba0bc5885a081fd1ad602543fa`: https://github.com/ascender1729/provenance-handoff-loss/tree/9760b04f57ac8aba0bc5885a081fd1ad602543fa
+
 The camera-ready adds Appendices A-E to the accepted paper; Appendix D holds the post-review experiments. Post-review results are reported separately and change no accepted number. All commands are offline and run from the repository root.
 
 | Paper element | Script | Data | Output |
