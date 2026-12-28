@@ -1,6 +1,6 @@
 # Paper: SUBMITTED VERSION
 
-These files are the anonymised version submitted for double-blind review at AIWILD (NeurIPS 2026 workshop, submission 87). The author block reads "Anonymous". The camera-ready version (due 4 December 2026) will replace these files.
+These files are the anonymised version submitted for double-blind review at AIWILD (NeurIPS 2026 workshop, submission 87). The author block reads "Anonymous". The de-anonymised camera-ready is distributed through OpenReview; the code and data it cites are at the commit named in the top-level README.
 
     prov_paper.tex       LaTeX source as submitted
     prov_paper.pdf       compiled PDF as submitted
